@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "version": "2026.12.29-r1",
+  "updatedAt": "2026-12-29T07:23:46.573Z",
+  "speciesUrl": "species_catalog.json",
+  "speciesSha256": "7c38c5b74a38ac0fb433a5416dc650b086232517eb63b9079120e6be6c989767",
+  "speciesBytes": 434127,
+  "inventoryUrl": "inventory_metadata.json",
+  "inventorySha256": "328c33b2f2cd584ee405cfc98aa98a73b9a991f53a7c77c2bd6a9b50dd3a2b6d",
+  "inventoryBytes": 803005,
+  "assetBaseUrl": "icons",
+  "counts": {
+    "species": 1525,
+    "evolutionFamilies": 243,
+    "scenes": 116,
+    "eggStaticConfigs": 1119,
+    "eggItems": 1053,
+    "fruits": 246,
+    "fashions": 1870,
+    "skills": 2029
+  }
+}
