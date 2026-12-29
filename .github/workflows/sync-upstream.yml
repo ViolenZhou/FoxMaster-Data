@@ -1,0 +1,48 @@
+name: Sync Upstream Game Metadata
+
+on:
+  workflow_dispatch:
+    inputs:
+      version_tag:
+        description: 'Optional custom version tag (leave empty for auto date tag)'
+        required: false
+        default: ''
+  schedule:
+    # Twice weekly: Monday & Thursday at 02:00 UTC (10:00 CST)
+    - cron: '0 2 * * 1,4'
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout FoxMaster-Data
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Sync from upstream zxsos/rocom-go
+        run: |
+          VER="${{ github.event.inputs.version_tag }}"
+          if [ -n "$VER" ]; then
+            node scripts/sync_metadata.mjs --in-place . --version "$VER"
+          else
+            node scripts/sync_metadata.mjs --in-place .
+          fi
+
+      - name: Commit and push if updated
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet && [ -z "$(git status --porcelain)" ]; then
+            echo "No metadata changes detected."
+            exit 0
+          fi
+          git add species_catalog.json inventory_metadata.json manifest.json icons/
+          git commit -m "data: auto-sync metadata from upstream rocom-go"
+          git push
