@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "version": "2026.12.29-r2",
-  "updatedAt": "2026-12-29T08:30:46.508Z",
+  "version": "2026.12.31-r2",
+  "updatedAt": "2026-12-31T05:02:32.000Z",
   "speciesUrl": "species_catalog.json",
-  "speciesSha256": "9ec459489c1123eb32c41467d560cb1c4e09c68bfc4dd8f9890ba77fbea420ed",
-  "speciesBytes": 290857,
+  "speciesSha256": "a585f71c309bfbbfc1283ada28742bd37fdd4cb19bd62ec6c4744c11f903058d",
+  "speciesBytes": 426422,
   "inventoryUrl": "inventory_metadata.json",
-  "inventorySha256": "655d10ab818c624f7519f1dd780eff2138c88b3a00dff976af562c25ab591243",
-  "inventoryBytes": 803311,
+  "inventorySha256": "36d2361a0a2196a88f8bb3f02677e6b261a7dcd9fbacea595fe43e9a3a7c12bc",
+  "inventoryBytes": 844281,
   "assetBaseUrl": "icons",
   "counts": {
-    "species": 1624,
-    "evolutionFamilies": 261,
+    "species": 2376,
+    "evolutionFamilies": 285,
     "scenes": 116,
-    "eggStaticConfigs": 1119,
-    "eggItems": 1053,
+    "eggStaticConfigs": 1220,
+    "eggItems": 1233,
     "fruits": 246,
     "fashions": 1870,
-    "skills": 2029
+    "skills": 2094
   }
 }
